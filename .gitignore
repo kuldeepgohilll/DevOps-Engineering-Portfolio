@@ -1,0 +1,38 @@
+# Git
+**/.git/
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.venv/
+**/venv/
+**/env/
+
+# Node
+**/node_modules/
+**/dist/
+**/build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/*service-account*.json
+**/*credentials*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Terraform (for tomorrow's project)
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/terraform.tfvars
+**/terraform.tfvars.json
