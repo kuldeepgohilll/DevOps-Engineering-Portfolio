@@ -51,6 +51,7 @@ Multi-Environment-Cloud-Infrastructure-with-Terraform/
     └── cdn/
         └── main.tf
 
+```
 ## Validation Evidence
 
 The Terraform configuration was initialized successfully, and Terraform validation confirmed that the configuration is valid.
