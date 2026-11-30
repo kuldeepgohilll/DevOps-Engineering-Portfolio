@@ -46,5 +46,42 @@ Python, FastAPI, Docker, Kubernetes, kind, Helm, OpenTelemetry, Prometheus, Graf
 ```bash
 cd sre-observability-lab
 make up
+```
 
+---
 
+### 2. Multi-Environment Cloud Infrastructure with Terraform
+
+A modular Infrastructure as Code project that organizes AWS infrastructure configuration across Development, Staging, and Production environments using Terraform and Terragrunt.
+
+**Key Features**
+- Reusable Terraform infrastructure modules.
+- VPC with public and private subnets.
+- EC2 compute configuration and IAM instance profile.
+- Amazon RDS MySQL configuration.
+- CloudFront CDN configuration.
+- Separate Dev, Stage, and Prod Terragrunt environments.
+- Sensitive variable handling and Git exclusions.
+
+**Technology Stack**
+
+Terraform, Terragrunt, AWS, Linux, Git, GitHub.
+
+**Infrastructure Modules**
+- Network — VPC, subnets, Internet Gateway, and route tables.
+- Compute — EC2, security group, and IAM instance profile.
+- Database — Amazon RDS MySQL.
+- CDN — Amazon CloudFront.
+
+**Documentation**
+- [Terraform Project README](./terraform-infrastructure/README.md)
+- [Architecture Documentation](./terraform-infrastructure/docs/architecture.md)
+- [Terraform Configuration](./terraform-infrastructure/main.tf)
+- [Terraform Modules](./terraform-infrastructure/modules/)
+- [Environment Configurations](./terraform-infrastructure/environments/)
+
+**Validation Status**
+
+Terraform root configuration and all three Terragrunt environments passed validation.
+
+**Deployment Status:** Configuration validation completed. AWS infrastructure has not been deployed.
