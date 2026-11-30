@@ -50,3 +50,11 @@ Multi-Environment-Cloud-Infrastructure-with-Terraform/
     │   └── main.tf
     └── cdn/
         └── main.tf
+
+## Validation Evidence
+
+The Terraform configuration was initialized successfully, and Terraform validation confirmed that the configuration is valid.
+
+![Terraform validation screenshot](./proofs/terraform-validation.png)
+
+The screenshot provides terminal evidence of successful initialization and validation. AWS infrastructure has not been deployed.

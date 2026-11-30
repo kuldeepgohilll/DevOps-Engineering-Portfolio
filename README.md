@@ -85,3 +85,11 @@ Terraform, Terragrunt, AWS, Linux, Git, GitHub.
 Terraform root configuration and all three Terragrunt environments passed validation.
 
 **Deployment Status:** Configuration validation completed. AWS infrastructure has not been deployed.
+
+### Validation Evidence
+
+The Terraform configuration and Dev, Stage, and Prod Terragrunt environments passed validation.
+
+**Proof:** [View Terraform validation screenshot](./terraform-infrastructure/proofs/terraform-validation.png)
+
+**Deployment Status:** Validation completed successfully. AWS infrastructure has not been deployed.
